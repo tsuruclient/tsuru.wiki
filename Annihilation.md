@@ -1,4 +1,3 @@
-# Annihilation
 読めない領域のコードです
 
 |location|reason|
